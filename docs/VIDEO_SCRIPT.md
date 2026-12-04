@@ -1,8 +1,9 @@
-# Video recording script — one video per part
+# Video recording script: one video, one chapter per part
 
-Assignment 4 asks for a YouTube video for each part with a full code walkthrough and the code running. This script
-gives each video the same shape (~8–12 minutes): **concept → code → run in the terminal → run in the browser → the
-four modes side by side → one failure case → takeaway**. Paste each link into the *Videos* table in the root README.
+The whole assignment is one YouTube video, with a full code walkthrough and the code running. Each part below is one
+chapter with the same shape: **concept → code → run in the terminal → run in the browser → the four modes side by
+side → one failure case → takeaway**. Add the video link and each chapter’s start time to the *Video* table in the
+root README.
 
 ## Before recording (once)
 

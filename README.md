@@ -42,7 +42,7 @@ Reference course: [dlmastery/simple-coding-harness/genui](https://github.com/dlm
 7. [Security model](#security-model)
 8. [Testing and verification](#testing-and-verification)
 9. [Live mode with Claude](#live-mode-with-claude)
-10. [Videos](#videos)
+10. [Video](#video)
 11. [Repository layout](#repository-layout)
 12. [Limitations](#limitations)
 13. [Credits](#credits)
@@ -608,19 +608,22 @@ python3.12 serve.py --live
 
 ---
 
-## Videos
+## Video
 
-One recording per part, following [docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) (what to open, run and point at).
+One recording of the whole assignment, with a YouTube chapter for each part, so every part below has its own link.
+[docs/VIDEO_SCRIPT.md](docs/VIDEO_SCRIPT.md) lists what to open, run and point at in each chapter.
 
-| Part | Topic | YouTube |
+**Video:** *link to be added*
+
+| Part | Topic | Chapter starts at |
 |---|---|---|
-| 0 | Introduction, the two decisions, foundations lab | *link to be added* |
-| 1 | AG-UI: all four modes | *link to be added* |
-| 2 | A2UI: all four modes | *link to be added* |
-| 3 | MCP Apps: all four modes | *link to be added* |
-| 4 | json-render: all four modes | *link to be added* |
-| 5 | OpenUI Lang: all four modes | *link to be added* |
-| 6 | Harness integration: all four modes, tests and conformance | *link to be added* |
+| 0 | Introduction, the two decisions, foundations lab | *mm:ss* |
+| 1 | AG-UI: all four modes | *mm:ss* |
+| 2 | A2UI: all four modes | *mm:ss* |
+| 3 | MCP Apps: all four modes | *mm:ss* |
+| 4 | json-render: all four modes | *mm:ss* |
+| 5 | OpenUI Lang: all four modes | *mm:ss* |
+| 6 | Harness integration: all four modes, tests and conformance | *mm:ss* |
 
 ---
 
